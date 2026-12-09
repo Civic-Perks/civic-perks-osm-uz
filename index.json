@@ -1,0 +1,120 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "UZ",
+  "name": "Uzbekistan"
+ },
+ "at": "2026-12-09T18:39:08Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 117371,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 11254,
+   "bytes": 899788,
+   "south": 37.0298,
+   "north": 39.6599
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 10665,
+   "bytes": 899753,
+   "south": 39.6598,
+   "north": 40.0841
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11252,
+   "bytes": 899777,
+   "south": 40.0841,
+   "north": 40.4031
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 10913,
+   "bytes": 899764,
+   "south": 40.403,
+   "north": 40.7547
+  },
+  {
+   "file": "places/part-0005.json",
+   "count": 10558,
+   "bytes": 899741,
+   "south": 40.7546,
+   "north": 41.0336
+  },
+  {
+   "file": "places/part-0006.json",
+   "count": 10766,
+   "bytes": 899839,
+   "south": 41.0335,
+   "north": 41.2658
+  },
+  {
+   "file": "places/part-0007.json",
+   "count": 10055,
+   "bytes": 899774,
+   "south": 41.2657,
+   "north": 41.3
+  },
+  {
+   "file": "places/part-0008.json",
+   "count": 10106,
+   "bytes": 899751,
+   "south": 41.2999,
+   "north": 41.3384
+  },
+  {
+   "file": "places/part-0009.json",
+   "count": 10204,
+   "bytes": 899735,
+   "south": 41.3383,
+   "north": 41.4707
+  },
+  {
+   "file": "places/part-0010.json",
+   "count": 11004,
+   "bytes": 899776,
+   "south": 41.4707,
+   "north": 42.4076
+  },
+  {
+   "file": "places/part-0011.json",
+   "count": 10594,
+   "bytes": 831407,
+   "south": 42.4076,
+   "north": 48.7427
+  }
+ ],
+ "bytes": 9829105,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 14106,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 12419,
+    "bytes": 899767,
+    "south": 37.2011,
+    "north": 41.4396
+   },
+   {
+    "file": "cities/part-0002.json",
+    "count": 1687,
+    "bytes": 125820,
+    "south": 41.4396,
+    "north": 45.2336
+   }
+  ],
+  "bytes": 1025587
+ },
+ "repository": "civic-perks-osm-uz",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
