@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.14,"west":63.45,"north":40.15,"east":63.46},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/562161530",40.14547,63.45462,"Метан","amenity/fuel"],["node/12071093944",40.14558,63.45384,"Tok Bor","amenity/charging_station"]]}

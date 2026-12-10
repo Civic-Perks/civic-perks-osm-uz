@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.48,"west":68.74,"north":40.49,"east":68.75},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/325210406",40.48931,68.74572,"АГНКС Метан","amenity/fuel"],["node/6406275487",40.48936,68.74838,"Сырдарьинский облгаз","office/company"]]}

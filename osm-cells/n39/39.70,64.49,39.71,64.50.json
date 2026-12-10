@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.7,"west":64.49,"north":39.71,"east":64.5},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/7466446005",39.7072,64.49176,"Разъезд № 43","public_transport/station"],["way/798294377",39.70724,64.49199,"","public_transport/platform"]]}

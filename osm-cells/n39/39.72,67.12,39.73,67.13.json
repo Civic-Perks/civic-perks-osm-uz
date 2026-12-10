@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.72,"west":67.12,"north":39.73,"east":67.13},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1288059758",39.72116,67.12528,"","amenity/fuel"],["node/12079645881",39.72263,67.12892,"Tok Bor","amenity/charging_station"]]}

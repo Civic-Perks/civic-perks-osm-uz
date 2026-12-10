@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":39.51,"west":64.78,"north":39.52,"east":64.79},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/182070507",39.51078,64.7819,"","amenity/prison"],["node/3065076454",39.51305,64.78922,"bus stop","highway/bus_stop"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.13,"west":65.21,"north":40.14,"east":65.22},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["way/1333251482",40.13637,65.21887,"","public_transport/platform"],["node/12335025845",40.13649,65.21911,"Кармана","public_transport/station"]]}

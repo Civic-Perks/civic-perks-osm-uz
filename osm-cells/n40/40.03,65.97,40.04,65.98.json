@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.03,"west":65.97,"north":40.04,"east":65.98},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10883142273",40.03021,65.97143,"LockerPost #0122","amenity/parcel_locker"],["way/219028537",40.03163,65.97134,"maktab","amenity/school"]]}

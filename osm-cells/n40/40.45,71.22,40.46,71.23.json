@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.45,"west":71.22,"north":40.46,"east":71.23},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4853573623",40.45755,71.2213,"Автомойка","amenity/car_wash"],["way/494074029",40.45772,71.2232,"ВАТАНПАРВАР","office/government"]]}

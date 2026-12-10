@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.42,"west":71.67,"north":40.43,"east":71.68},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5027443222",40.42178,71.6752,"Метан заправка","amenity/fuel"],["way/199761115",40.42984,71.67223,"","man_made/works"]]}
