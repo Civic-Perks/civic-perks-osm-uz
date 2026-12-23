@@ -4,8 +4,9 @@ The named places and the cities of **Uzbekistan** (UZ), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 117,371 places in 11 part(s) of this repository
-- 14,106 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 117,365 places in 11 part(s) of this repository
+- 14,114 cities, towns, villages and hamlets in 2 file(s) under `cities/`
+- 7,452 transport stops and 166 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -15,7 +16,7 @@ country's OpenStreetMap extract by `mirror/country_jobs/` in the Civic Perks rep
 
 ## Cities
 
-The cities and towns this repository names — **71 cities**, **487 towns** and 13,548 smaller settlements, 14,106 rows in all:
+The cities and towns this repository names — **71 cities**, **495 towns** and 13,548 smaller settlements, 14,114 rows in all:
 
 | City | Kind | Latitude | Longitude |
 | --- | --- | ---: | ---: |
@@ -75,7 +76,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Toshkent | city | 41.3123 | 69.2787 |
 | Tórtkúl | city | 41.5544 | 61.0002 |
 | Uchquduq | city | 42.1533 | 63.5622 |
-| Urganch | city | 41.5518 | 60.6313 |
+| Urganch | city | 41.5511 | 60.6315 |
 | Urgut | city | 39.4092 | 67.2494 |
 | Uzun | city | 38.3643 | 68.0056 |
 | Vobkent | city | 40.0212 | 64.5181 |
@@ -116,10 +117,12 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Beshkent | town | 38.8203 | 65.6525 |
 | Beshkent | town | 38.8209 | 65.6567 |
 | Beshrabot | town | 40.2433 | 65.2971 |
+| Birlashgan | town | 41.4603 | 60.7536 |
 | Bo'ka | town | 40.8135 | 69.2005 |
 | Bo'ka | town | 40.8169 | 69.1998 |
 | Bo'ston | town | 40.0647 | 64.8114 |
 | Bo'ston (Bo'z) | town | 40.6890 | 71.9254 |
+| Bo'zqal'a | town | 41.9369 | 60.4171 |
 | Bog'don | town | 40.4161 | 67.1835 |
 | Bog'don | town | 40.4184 | 67.1813 |
 | Bog'ot | town | 41.3517 | 60.8084 |
@@ -142,7 +145,6 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Buvayda | town | 40.6383 | 71.0890 |
 | Buvayda | town | 40.6385 | 71.0850 |
 | Chambil | town | 40.9444 | 71.9866 |
-| Chandir | town | 41.5077 | 60.6692 |
 | Charxin | town | 39.6957 | 66.8225 |
 | Chelak | town | 39.9209 | 66.8610 |
 | Chelak | town | 39.9212 | 66.8632 |
@@ -157,6 +159,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Chiroqchi | town | 39.0270 | 66.5737 |
 | Chiroqchi | town | 39.0334 | 66.5758 |
 | Cho'lquvar | town | 40.3930 | 68.3872 |
+| Cholish | town | 41.6242 | 60.6881 |
 | Chorshanbe | town | 39.0362 | 66.9610 |
 | Chortoq | town | 41.0714 | 71.8190 |
 | Chortoq | town | 41.0722 | 71.8161 |
@@ -173,6 +176,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Dehqonobod | town | 40.5325 | 69.0304 |
 | Dehqonobod | town | 40.5325 | 69.0317 |
 | Denau | town | 38.8494 | 65.4740 |
+| Do'simbiy | town | 41.9277 | 60.2958 |
 | Do'stlik | town | 38.1726 | 67.8905 |
 | Do'stlik | town | 40.5258 | 68.0312 |
 | Do'stlik | town | 40.5288 | 68.0329 |
@@ -193,7 +197,6 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | G'allaorol | town | 40.0286 | 67.5912 |
 | G'allaquduq | town | 41.0058 | 69.4706 |
 | G'azalkent | town | 41.5649 | 69.7748 |
-| G'oybu | town | 41.5189 | 60.6118 |
 | G`azg`on | town | 40.5904 | 65.4928 |
 | G`oliblar | town | 40.4943 | 67.8792 |
 | Gagarin | town | 40.6631 | 68.1706 |
@@ -208,7 +211,6 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Gulobod | town | 39.5829 | 66.9662 |
 | Gumbaz | town | 40.7181 | 72.3346 |
 | Gurkirov | town | 40.9049 | 72.3709 |
-| Gurlan | town | 41.8391 | 60.3934 |
 | Gurlan | town | 41.8447 | 60.3899 |
 | Gʻijduvon | town | 40.0976 | 64.6787 |
 | Gʻozgʻon | town | 40.5894 | 65.4940 |
@@ -230,6 +232,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Ishtixon | town | 39.9630 | 66.4856 |
 | Iskandar | town | 41.5623 | 69.7124 |
 | Ispanza | town | 39.4180 | 67.2784 |
+| Istiqlol | town | 41.5020 | 60.7281 |
 | Izboskan | town | 41.0335 | 72.3448 |
 | Izboskan | town | 41.0387 | 72.3476 |
 | Jalaquduq | town | 40.7171 | 72.6448 |
@@ -282,6 +285,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Lebap | town | 41.0492 | 61.8817 |
 | Lebap | town | 41.0514 | 61.8799 |
 | Loyish | town | 39.8797 | 66.7535 |
+| Madaniy Yer | town | 41.4889 | 60.7821 |
 | Mahallai-Mirishkor | town | 40.0883 | 64.2742 |
 | Malikrabot | town | 40.1307 | 65.1843 |
 | Mangitlar | town | 41.6848 | 60.5223 |
@@ -289,6 +293,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Marhamat | town | 40.5039 | 72.3326 |
 | Marjonbuloq | town | 39.9374 | 67.4272 |
 | Marjonbuloq | town | 39.9374 | 67.4272 |
+| Markaziy Guliston | town | 41.9183 | 60.2024 |
 | Mashad | town | 41.0283 | 71.7510 |
 | Maygir | town | 40.8532 | 72.2485 |
 | Maygir | town | 40.8627 | 72.2464 |
@@ -313,6 +318,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Naymankoʻl | town | 42.2980 | 59.5525 |
 | Nazarbek | town | 41.3040 | 69.1355 |
 | Nishon | town | 38.6211 | 65.6895 |
+| Nukusyop | town | 41.8712 | 60.3085 |
 | Nurbuloq | town | 39.7446 | 66.4041 |
 | Nurbuloq | town | 39.7464 | 66.4065 |
 | Nuriston | town | 38.4888 | 65.6415 |
@@ -384,6 +390,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Qarataw | town | 42.0900 | 60.2798 |
 | Qaraózek | town | 43.0257 | 60.0158 |
 | Qaraózek | town | 43.0287 | 60.0160 |
+| Qarg'alar | town | 41.8939 | 60.3954 |
 | Qarliq | town | 39.0988 | 65.3610 |
 | Qayqi | town | 41.0605 | 72.0245 |
 | Qazanketken | town | 43.0042 | 59.3545 |
@@ -409,7 +416,6 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Qorashina | town | 38.3395 | 66.5733 |
 | Qorasuv | town | 40.7304 | 72.8857 |
 | Qorasuv | town | 40.7315 | 72.8820 |
-| Qorovul | town | 41.5601 | 60.5844 |
 | Qorovulbozor | town | 39.4973 | 64.7833 |
 | Qorovulbozor | town | 39.4996 | 64.7798 |
 | Qoshkopir | town | 41.5313 | 60.3484 |
@@ -464,6 +470,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Talimarjon | town | 38.3013 | 65.5524 |
 | Talimarjon | town | 38.3016 | 65.5520 |
 | Taqıyatas | town | 42.3351 | 59.5832 |
+| Taxtako'pir | town | 41.9191 | 60.2852 |
 | Taxtakópir | town | 43.0203 | 60.2832 |
 | Taxtakópir | town | 43.0207 | 60.2893 |
 | Terakzor | town | 40.8473 | 71.6867 |
@@ -534,7 +541,7 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Yangibozor | town | 40.0386 | 64.3841 |
 | Yangibozor | town | 41.3149 | 69.5219 |
 | Yangibozor | town | 41.3150 | 69.5230 |
-| Yangibozor | town | 41.7110 | 60.5311 |
+| Yangibozor | town | 41.7141 | 60.5249 |
 | Yangihayot | town | 40.9978 | 69.3650 |
 | Yangiobod | town | 39.9120 | 68.7847 |
 | Yangiobod | town | 41.1195 | 70.0949 |
@@ -547,6 +554,8 @@ The cities and towns this repository names — **71 cities**, **487 towns** and 
 | Yanikorgon | town | 41.1847 | 71.7266 |
 | Yaypan | town | 40.3764 | 70.8145 |
 | Yaypan | town | 40.3764 | 70.8146 |
+| Yormish | town | 41.8525 | 60.4174 |
+| Yosh Kuch | town | 41.4593 | 60.8074 |
 | Yozyovon | town | 40.6524 | 71.7344 |
 | Yozyovon | town | 40.6622 | 71.7306 |
 | Yuqori G'azberon | town | 39.9005 | 64.2960 |

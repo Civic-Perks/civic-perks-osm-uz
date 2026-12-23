@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "UZ",
+  "name": "Uzbekistan"
+ },
+ "at": "2026-12-23T10:54:14Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 7452,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 7452,
+   "bytes": 824029,
+   "south": 37.0298,
+   "north": 44.8909
+  }
+ ],
+ "bytes": 824029,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 166,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 166,
+    "bytes": 167854
+   }
+  ],
+  "bytes": 167854,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
